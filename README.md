@@ -4,7 +4,7 @@ An interactive 2D grid-world simulation showcasing autonomous robot navigation a
 
 ---
 
-## 🛠️ Theoretical Navigation Concepts
+##  Theoretical Navigation Concepts
 
 ### 1. Occupancy Grid Representation
 The environment is modeled as a 2D **Binary Occupancy Grid** $\mathcal{M}$ of size $H \times W$.
@@ -48,7 +48,7 @@ In an 8-connected configuration, diagonal movement between two diagonal obstacle
 
 ---
 
-## 📂 File Architecture
+##  File Architecture
 
 The repository contains the following modules:
 1. `requirements.txt`: Project dependencies (`numpy`, `matplotlib`).
@@ -58,7 +58,7 @@ The repository contains the following modules:
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Installation
 Ensure Python 3.8+ is installed. Clone the repository and install the dependencies:
